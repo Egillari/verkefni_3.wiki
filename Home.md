@@ -1,3 +1,3 @@
-# verkefni 3 LCD
+# Verkefni 3 LCD
 
 velkominn 

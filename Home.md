@@ -1,3 +1,4 @@
 # Verkefni 3 LCD
 
-velkominn 
+spurningar:
+1. 

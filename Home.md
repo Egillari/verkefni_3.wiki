@@ -1,1 +1,3 @@
-Welcome to the verkefni_3 wiki!
+# verkefni 3 LCD
+
+velkominn 

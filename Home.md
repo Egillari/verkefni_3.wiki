@@ -13,4 +13,4 @@ spurningar:
 * [Kóðaskrá](https://github.com/Egillari/verkefni_3/blob/master/lcd.ino)
 ### aukaverkefni
 * [Myndband af verklegri æfingu](https://www.youtube.com/watch?v=tf24I8--Ruw)
-* [Kóðaskrá]()
+* [Kóðaskrá](https://github.com/Egillari/verkefni_3/blob/master/lcdauka.ino)

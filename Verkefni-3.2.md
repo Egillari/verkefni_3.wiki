@@ -6,4 +6,5 @@ Spurningar:
 1. NPN tekur straum og þá kemur magnaður straumur en PNP gerir öfugt og gefur út straum þegar það er ekki að fá straum inn.
 * [kóðaskrá](https://github.com/Egillari/verkefni_3/blob/master/dcmotor.ino)
 * [tinkercad skrá](https://www.tinkercad.com/things/hMuQxqgXHgT-dazzling-esboo/editel)
+![](https://github.com/Egillari/verkefni_3/blob/master/AE96F5DE-BEEC-458E-BF3C-70D47826EE1E.jpeg)
  

@@ -5,3 +5,5 @@ Spurningar:
 1. lítið tæki sem tekur straum og magnar hann
 1. NPN tekur straum og þá kemur magnaður straumur en PNP gerir öfugt og gefur út straum þegar það er ekki að fá straum inn.
 * [kóðaskrá](https://github.com/Egillari/verkefni_3/blob/master/dcmotor.ino)
+* [tinkercad skrá](https://www.tinkercad.com/things/hMuQxqgXHgT-dazzling-esboo/editel)
+ 

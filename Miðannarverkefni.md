@@ -1,3 +1,4 @@
 Ég fylgi bara leiðbeningunum fyrir þetta verkefni, hér fyrir neðan er hægt að finna kóðaskrá til að sjá hvernig ég gerði kóðan. Svo er líka hægt að finna hönnunar teikninguna sem mundi smella saman og inn casingunni mundi vera arduinoið tengt við matrix-ið þar sem lóðuninn sem ég gerði er líka hægt að finna hér fyrir neðan. Ég var ekki alveg búinn með alla lóðuninna þ.e.a.s lóðunn á vírum fyrir takkann. annars var allt í virki.
 * [Linkur á kóðaskrá](https://github.com/Egillari/verkefni_3/blob/master/matrix.ino)
 * [Linkur á 3D hönnunarteikningu](https://www.tinkercad.com/things/4GCflfUhMTD-arduino-8x8-matrix-joystick-casing)
+![](https://github.com/Egillari/verkefni_3/blob/master/D393B759-2246-4C3A-B129-519A986BB246.jpeg)
